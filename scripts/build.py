@@ -34,8 +34,9 @@ AUTHOR = {
     "@type": "Person",
     "@id": f"{SITE}/#prakash",
     "name": "Prakash Bhattarai",
-    "url": "https://prakashbhattarai.com/",
-    "jobTitle": "Meditation teacher",
+    "url": "https://prakashbhattarai.com/about-prakash",
+    "jobTitle": "Calm Coach & Mentor",
+    "sameAs": ["https://prakashbhattarai.com/"],
 }
 
 
@@ -210,7 +211,9 @@ def render(page, pages):
       <img src="/img/prakash.webp" alt="Prakash Bhattarai" width="72" height="72" loading="lazy" class="w-[72px] h-[72px] rounded-full object-cover flex-none">
       <div>
         <p class="text-amber-200 tracking-widest text-xs mb-1">ABOUT THE AUTHOR</p>
-        <p class="text-slate-300 leading-relaxed"><a href="https://prakashbhattarai.com/?utm_source=singingbowlaustralia&amp;utm_medium=referral&amp;utm_campaign=author" class="text-slate-100 font-medium underline decoration-amber-400/60 hover:text-amber-200">Prakash Bhattarai</a> is a meditation teacher in the Canberra region of Australia who helps busy people become more aware and calm. Prakash runs the Meditation for Beginners community and writes free guides at <a href="https://meditationforbeginners.com/?utm_source=singingbowlaustralia&amp;utm_medium=referral&amp;utm_campaign=author" class="text-slate-100 underline decoration-amber-400/60 hover:text-amber-200">meditationforbeginners.com</a>.</p>
+        <p class="text-slate-300 leading-relaxed"><a href="https://prakashbhattarai.com/about-prakash?utm_source=singingbowlaustralia&amp;utm_medium=referral&amp;utm_campaign=author" rel="noopener" class="text-slate-100 font-medium underline decoration-amber-400/60 hover:text-amber-200">Prakash Bhattarai</a> <span class="text-slate-500">· Calm Coach &amp; Mentor</span></p>
+        <p class="text-slate-200 italic mt-1">“I help busy people keep their calm without losing themselves.”</p>
+        <p class="text-slate-300 leading-relaxed mt-2">Prakash is a meditation teacher in the Canberra region of Australia. He runs the Meditation for Beginners community, writes free guides at <a href="https://meditationforbeginners.com/?utm_source=singingbowlaustralia&amp;utm_medium=referral&amp;utm_campaign=author" class="text-slate-100 underline decoration-amber-400/60 hover:text-amber-200">meditationforbeginners.com</a> and offers <a href="https://prakashbhattarai.com/coaching?utm_source=singingbowlaustralia&amp;utm_medium=referral&amp;utm_campaign=author" rel="noopener" class="text-slate-100 underline decoration-amber-400/60 hover:text-amber-200">online coaching and mentoring</a> that starts with a free 15-minute strategy call.</p>
       </div>
     </div>
   </aside>
